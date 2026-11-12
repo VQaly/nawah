@@ -1,4 +1,4 @@
-from .core import (
+from .nawah import (
     تشغيل_المشروع,
     سجل,
     احفظ,
